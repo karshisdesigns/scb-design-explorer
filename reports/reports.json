@@ -1,0 +1,18 @@
+{
+ "Austin - Bergstrom International Airport": {
+  "file": "austin-bergstrom-AUS.pdf",
+  "preview": "austin-bergstrom-AUS.webp"
+ },
+ "Kempegowda International Airport": {
+  "file": "kempegowda-BLR.pdf",
+  "preview": "kempegowda-BLR.webp"
+ },
+ "Portland International Airport": {
+  "file": "portland-PDX.pdf",
+  "preview": "portland-PDX.webp"
+ },
+ "Stockholm Arlanda Airport": {
+  "file": "stockholm-arlanda-ARN.pdf",
+  "preview": "stockholm-arlanda-ARN.webp"
+ }
+}
